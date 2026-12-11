@@ -1,0 +1,8 @@
+{
+  "name": "StudyBuddy",
+  "description": "College Mathematics AI Tutor — adaptive step-by-step mathematical reasoning, multimodal problem extraction, and independent symbolic/numerical verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
